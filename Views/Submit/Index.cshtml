@@ -1,0 +1,23 @@
+@{
+    ViewData["Title"] = "Submit";
+}
+<div class="container py-4">
+    <h2>Submit a Message</h2>
+
+    @if (TempData["Ok"] != null)
+    {
+        <div class="alert alert-success">@TempData["Ok"]</div>
+    }
+
+    <form method="post">
+        <div class="mb-3">
+            <label class="form-label">Message (optional)</label>
+            <input name="message" class="form-control" />
+        </div>
+        <button type="submit" class="btn btn-success">Submit</button>
+        @Html.AntiForgeryToken()
+    </form>
+
+    <hr class="my-4" />
+    <p>Open the <a asp-controller="Home" asp-action="Chat">Chat</a> page in another tab to see the notification pop up live.</p>
+</div>

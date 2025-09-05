@@ -1,0 +1,19 @@
+@{
+    ViewData["Title"] = "Chat";
+}
+<div class="container py-4">
+    <h2>Live Chat</h2>
+    <div class="mb-3">
+        <input id="userInput" class="form-control" placeholder="Your name" />
+    </div>
+    <div class="mb-3">
+        <input id="messageInput" class="form-control" placeholder="Your message" />
+    </div>
+    <button id="sendBtn" class="btn btn-primary mb-3">Send</button>
+
+    <ul id="messagesList" class="list-group"></ul>
+
+    <hr class="my-4" />
+    <h5>Notifications</h5>
+    <div id="notifArea" class="alert alert-info" style="display:none;"></div>
+</div>

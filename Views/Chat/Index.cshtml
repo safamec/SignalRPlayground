@@ -1,0 +1,30 @@
+@{
+    ViewData["Title"] = "Chat";
+}
+
+<div class="container py-4">
+    <h1 class="display-6">TutorialsEU SignalR</h1>
+    <p class="text-muted mb-4">Subscribe now and never miss out amazing .NET tutorials</p>
+
+    <div class="mb-3 row g-2 align-items-center">
+        <label class="col-sm-2 col-form-label">Your Name:</label>
+        <div class="col-sm-4">
+            <input id="userInput" class="form-control" placeholder="Your name" />
+        </div>
+    </div>
+
+    <div class="row g-2 align-items-center mb-3">
+        <div class="col-sm-6">
+            <input id="messageInput" class="form-control" placeholder="Write a message" />
+        </div>
+        <div class="col-sm-2">
+            <button id="sendButton" class="btn btn-outline-secondary w-100">Send</button>
+        </div>
+    </div>
+
+    <ul id="messagesList" class="list-group list-group-flush"></ul>
+</div>
+
+@section Scripts {
+    <script src="~/js/chat.js" asp-append-version="true"></script>
+}
